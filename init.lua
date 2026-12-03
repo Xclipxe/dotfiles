@@ -482,6 +482,10 @@ vim.keymap.set("n", "<leader>hp", function() harpoon:list():prev() end)
 vim.keymap.set("n", "<leader>hn", function() harpoon:list():next() end)
 
 -- misc
+vim.keymap.set("i", "<C-a>", "<Home>", { noremap = true })
+vim.keymap.set("i", "<C-e>", "<End>", { noremap = true })
+vim.keymap.set("i", "<C-f>", "<Right>", { noremap = true })
+vim.keymap.set("i", "<C-b>", "<Left>", { noremap = true })
 vim.keymap.set("n", "<leader>tt", "<cmd>tab terminal<CR>", { noremap = true })
 vim.opt.encoding = 'utf-8'
 vim.opt.fileencoding = 'utf-8'
