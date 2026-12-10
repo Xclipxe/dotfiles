@@ -445,9 +445,10 @@ systemctl --user status plasma-powerdevil.service
 ```shell
 # add to startdwm.sh
 xset s off
+xset -dpms
 ```
 
-It's the X screen saver.
+It's the X screen saver and display power management signaling
 
 ### OBS
 
